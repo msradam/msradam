@@ -9,7 +9,6 @@ Software Engineer at **IBM** working on mainframe modernization and developer to
 🖥️ **Mainframe Load Testing** — Bringing cloud-native testing tools to IBM Z
 - [xk6-tn3270](https://github.com/msradam/xk6-tn3270) — k6 extension for TN3270 terminal testing
 - [k6port](https://github.com/msradam/k6port) — Grafana k6 ported to z/OS
-- [k6-zos-scripts](https://github.com/msradam/k6-zos-scripts) — k6 load testing scripts for z/OS
 
 🗺️ **Geospatial & Urban Data** — Understanding cities through data
 - [dream-meridian](https://github.com/msradam/dream-meridian) — Geospatial intelligence at the Edge
@@ -18,8 +17,8 @@ Software Engineer at **IBM** working on mainframe modernization and developer to
 
 🌍 **Climate & Social Impact**
 - [our-era](https://github.com/msradam/our-era) — LEAP Climate Hackathon 2026
+- [ysds-analysis-mph](https://github.com/msradam/ysds-analysis-mph) — Youth Safety & Design Standard policy analysis
 - [carceral-contagion](https://github.com/msradam/carceral-contagion) — Epidemic model of mass incarceration
-- [shadowmaps](https://github.com/msradam/shadowmaps) — Urban heat & shade analysis
 
 ## Links
 
