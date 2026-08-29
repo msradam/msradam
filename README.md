@@ -1,6 +1,6 @@
 # Hey, I'm Adam 👋
 
-Software Engineer at **IBM** working on mainframe modernization and developer tooling.
+Senior Software Engineer at **Grafana Labs** working on AI/ML.
 
 📍 New York City | 🎓 M.S. Computer Engineering @ NYU | 🎭 B.A. CS & Theater @ Wesleyan
 
